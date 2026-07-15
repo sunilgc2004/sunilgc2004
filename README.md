@@ -1,16 +1,57 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sunil G C</h1>
 
-<!--
-**sunilgc2004/sunilgc2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Computer Science Engineer | Java Developer | QA Automation | AI Enthusiast
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+🎓 Final Year B.E. Computer Science Student
+
+🌱 Currently learning
+- Advanced Java
+- Spring Boot
+- Selenium with Java
+- REST API Testing
+
+💡 Interested in
+- Software Development
+- QA Automation
+- AI Applications
+- Cloud Computing
+
+---
+
+## 🛠 Tech Stack
+
+Java • Python • SQL • HTML • CSS • JavaScript
+
+Selenium • TestNG • Maven • Git • GitHub
+
+MySQL • VS Code • IntelliJ IDEA
+
+---
+
+## 🚀 Projects
+
+⭐ Jarvis AI Assistant
+
+⭐ Local Food Marketplace
+
+⭐ College Management System
+
+⭐ Automated Medicine Reminder
+
+⭐ Tech Venture Website
+
+---
+
+## 📫 Connect with Me
+
+LinkedIn: Your LinkedIn
+
+Email: yourmail@gmail.com
+
+GitHub: https://github.com/sunilgc2004
