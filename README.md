@@ -52,6 +52,6 @@ MySQL • VS Code • IntelliJ IDEA
 
 LinkedIn: Your LinkedIn
 
-Email: yourmail@gmail.com
+Email: sunilgc4454@gmail.com
 
 GitHub: https://github.com/sunilgc2004
