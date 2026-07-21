@@ -8,7 +8,7 @@ Computer Science Engineer | Java Developer | QA Automation | AI Enthusiast
 
 ## 👨‍💻 About Me
 
-🎓 Final Year B.E. Computer Science Student
+🎓B.E. Computer Science Graduate
 
 🌱 Currently learning
 - Advanced Java
